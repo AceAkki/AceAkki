@@ -19,7 +19,7 @@
 ```bash
 $ cat /etc/akshayp.conf
 
-name        = "Akshay R"
+name        = "Akshay R P"
 role        = "Frontend & Mobile Developer"
 main_stack  = ["React", "TypeScript", "JavaScript", "Node.js", "CSS", "HTML", "python"]
 leveling_up = "React Native"          # training arc in progress
