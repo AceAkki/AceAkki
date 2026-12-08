@@ -19,7 +19,7 @@
 ```bash
 $ cat /etc/akshayp.conf
 
-name        = "Akshay R P"
+name        = "Akshay R"
 role        = "Frontend & Mobile Developer"
 main_stack  = ["React", "TypeScript", "JavaScript", "Node.js", "CSS", "HTML", "python"]
 leveling_up = "React Native"          # training arc in progress
@@ -27,7 +27,7 @@ motto       = "Turn ideas into things people actually use"
 status      = "Open to collaborations & opportunities"
 ```
 
-I build fast, clean, user-focused web and mobile apps. Right now I'm in my **React Native training arc**, taking what I know from the web and pushing it onto Android devices.
+I build fast, clean, user-focused web and mobile apps. Right now I'm in my **React Native training arc**, taking what I know from the web and pushing it onto Android devices. Creating some user friendly apps. 
 
 ---
 
