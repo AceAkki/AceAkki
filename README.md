@@ -178,8 +178,6 @@ An Android app that pulls data from pokeapi.co and presents Pokemon info in a cl
 │ TOP SKILLS .. React · TypeScript · React Native · CSS · HTML
 │ CURRENT OP .. Porting dashboard to mobile
 │ WEAKNESS .... Anime, coffee, "one more commit"
-│ RISK LEVEL .. LOW  (to humans)
-│               EXTREME (to bugs)
 └─ SOURCE: public repos · status: friendly ─────
 ```
 
