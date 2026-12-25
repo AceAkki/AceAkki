@@ -27,7 +27,7 @@ motto       = "Turn ideas into things people actually use"
 status      = "Open to collaborations & opportunities"
 ```
 
-I build fast, clean, user-focused web and mobile apps. Right now I'm in my **React Native and python training arc**, and I am currently taking what I know from the web and pushing it onto Android devices. Creating some user friendly apps. working on grocerlist app 
+I build fast, clean, user-focused web and mobile apps. Right now I'm in my **React Native and python training arc**, and I am currently taking what I know from the web and pushing it onto Android devices. Creating some user friendly apps. Currently working on grocerlist webapp for easier grocery list updates that user can share. 
 
 ---
 
