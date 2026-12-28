@@ -168,29 +168,6 @@ An Android app that pulls data from pokeapi.co and presents Pokemon info in a cl
 <img src="./assets/your-image.png" width="400" alt="..." />
 -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:00E5FF&height=55&section=header&text=CITY%20PROFILER%20//%20SCAN%20COMPLETE&fontSize=20&fontColor=ffffff&animation=twinkling" width="100%" alt="profiler banner" />
-
-
-```text
-┌─ TARGET PROFILE ─────────────────────────────
-│ NAME ........ Akshay R P
-│ OCCUPATION .. Frontend & Mobile Developer
-│ TOP SKILLS .. React · TypeScript · React Native · CSS · HTML · python
-│ CURRENT OP .. Porting dashboard to mobile
-│ WEAKNESS .... Anime, coffee, "one more commit"
-└─ SOURCE: public repos · status: friendly ─────
-```
-
-```text
- ░░▒▒▓▓ NETWORK TRACE ▓▓▒▒░░
-
-  [you] ──► [my profile] ──► [my repos] ──► [collab?]
-                                  │
-                                  └──► React · TS · RN · Node
-```
-
-Everything is connected, so I build with security, privacy, and clean data flow in mind.
-
 <!-- Add your own Watch Dogs image/GIF here by URL if you want official media:
 <img src="https://YOUR_IMAGE_URL" width="100%" alt="..." />
 -->
