@@ -152,26 +152,6 @@ An Android app that pulls data from pokeapi.co and presents Pokemon info in a cl
   └──────────────────────────────────────────────┘
 ```
 
-### 👊 Training regimen (One Punch Man mode)
-
-![One Commit](https://img.shields.io/badge/ONE_COMMIT-ONE_BUG_DOWN-ffd400?style=for-the-badge&labelColor=d62828)
-
-```text
-  100 commits
-  100 code reviews
-  100 components refactored
-  10 km of debugging
-  ...no skipping, no overengineering.
-```
-
-<!-- Want official art here? Add your own image, e.g.:
-<img src="./assets/your-image.png" width="400" alt="..." />
--->
-
-<!-- Add your own Watch Dogs image/GIF here by URL if you want official media:
-<img src="https://YOUR_IMAGE_URL" width="100%" alt="..." />
--->
-
 ---
 
 ## `> ./stats.sh`
